@@ -1,0 +1,34 @@
+-- oink.industries
+-- lua source: addons/rde_glide_vehicules/lua/autorun/glide_tuning_10_config.lua
+GlideTuning.Register(
+    "models/glide/gtav/bravado_greenwood/bravado_greenwood.mdl",
+    "models/glide/gtav/bravado_greenwood/bravado_greenwood_tuning.mdl"
+)
+GlideTuning.Register(
+    "models/glide/gtav/bravado_greenwood/bravado_greenwood_police_1.mdl",
+    "models/glide/gtav/bravado_greenwood/bravado_greenwood_tuning.mdl"
+)
+GlideTuning.Register(
+    "models/glide/gtav/bravado_greenwood/bravado_greenwood_police_2.mdl",
+    "models/glide/gtav/bravado_greenwood/bravado_greenwood_tuning.mdl"
+)
+GlideTuning.Register(
+    "models/glide/gtav/bravado_greenwood/bravado_greenwood_police_3.mdl",
+    "models/glide/gtav/bravado_greenwood/bravado_greenwood_tuning.mdl"
+)
+GlideTuning.Register(
+    "models/glide/gtav/bravado_greenwood/bravado_greenwood_police_4.mdl",
+    "models/glide/gtav/bravado_greenwood/bravado_greenwood_tuning.mdl"
+)
+GlideTuning.Register(
+    "models/glide/gtav/bravado_greenwood/bravado_greenwood_police_5.mdl",
+    "models/glide/gtav/bravado_greenwood/bravado_greenwood_tuning.mdl"
+)
+GlideTuning.Register(
+    "models/glide/gtav/annis_requiem_zr/annis_requiem_zr.mdl",
+    "models/glide/gtav/annis_requiem_zr/annis_requiem_zr_tuning.mdl"
+)
+GlideTuning.Register(
+    "models/glide/gtav/annis_elegy_rh6/annis_elegy_rh6.mdl",
+    "models/glide/gtav/annis_elegy_rh6/annis_elegy_rh6_tuning.mdl"
+)

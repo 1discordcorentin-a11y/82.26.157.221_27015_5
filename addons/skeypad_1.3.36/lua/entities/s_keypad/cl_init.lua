@@ -1,0 +1,3 @@
+-- oink.industries
+-- lua source: addons/skeypad_1.3.36/lua/entities/s_keypad/cl_init.lua
+return gluapack()()

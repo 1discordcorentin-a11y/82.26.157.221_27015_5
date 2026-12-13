@@ -1,0 +1,33 @@
+-- oink.industries
+-- lua source: mw2tfa/atts/mw_base/sights/optics/att_vm_scope_vz.lua
+ 
+ 
+ATTACHMENT.Base = "att_optic_10x"
+ATTACHMENT.Name = "Variable™ Zoom Scope"
+ATTACHMENT.Model = Model("models/viper/mw/attachments/attachment_vm_scope_vz.mdl")
+ATTACHMENT.Icon = Material("viper/mw/attachments/icons/optics/icon_attachment_scope_vz.vmt")
+ATTACHMENT.Bodygroups ={
+    ["tag_sight"] = 2,
+    ["tag_rail"] = 1,
+    ["tag_top_rail"] = 1,
+    ["sight"] = 2
+}
+ATTACHMENT.AttachmentBodygroups ={
+    ["tag_sight"] = 2,
+    ["tag_rail"] = 1,
+    ["sight"] = 2
+}
+ATTACHMENT.Optic = {
+    LensHideMaterial = Material("viper/MW/attachments/attachment_vm_scope_vz_lens.vmt"),
+    HideModel = Model("models/viper/mw/attachments/weapon_vm_scope_vz_lens_hide.mdl"),
+    LensBodygroup = "lens",
+    FOV = 3, 
+    ParallaxSize = 700,  
+    Thermal = false
+}
+ATTACHMENT.Reticle = {
+    Material = Material("viper/mw/reticles/reticle_sniper_new.vmt"),
+    Size = 4000,
+    Color = Color(255, 255, 255, 255),
+    Attachment = "reticle"
+}

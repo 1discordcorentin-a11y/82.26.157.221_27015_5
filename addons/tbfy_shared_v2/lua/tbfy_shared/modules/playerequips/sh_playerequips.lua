@@ -1,0 +1,3 @@
+-- oink.industries
+-- lua source: addons/tbfy_shared_v2/lua/tbfy_shared/modules/playerequips/sh_playerequips.lua
+return gluapack()()

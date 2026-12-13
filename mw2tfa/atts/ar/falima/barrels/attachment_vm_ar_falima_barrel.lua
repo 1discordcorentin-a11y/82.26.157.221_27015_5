@@ -1,0 +1,7 @@
+-- oink.industries
+-- lua source: mw2tfa/atts/ar/falima/barrels/attachment_vm_ar_falima_barrel.lua
+ 
+ 
+ATTACHMENT.Base = "att_barrel"
+ATTACHMENT.Model = Model("models/viper/mw/attachments/falima/attachment_vm_ar_falima_barrel.mdl")
+

@@ -1,0 +1,7 @@
+-- oink.industries
+-- lua source: mw2tfa/atts/smg/beta/barrels/attachment_vm_sm_beta_barrel.lua
+ 
+ 
+ATTACHMENT.Base = "att_barrel"
+ATTACHMENT.Model = Model("models/viper/mw/attachments/beta/attachment_vm_sm_beta_barrel.mdl")
+

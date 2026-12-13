@@ -1,0 +1,3 @@
+-- oink.industries
+-- lua source: addons/mrp_cooking/lua/mrp_cooking/cl_pan.lua
+return gluapack()()

@@ -1,0 +1,35 @@
+-- oink.industries
+-- lua source: addons/zeros_methlab02_v1.4.8/lua/entities/zmlab2_item_lox/shared.lua
+
+
+
+
+
+ENT.Type = "anim"
+ENT.Base = "base_anim"
+ENT.Model = "models/zerochain/props_methlab/zmlab2_lox.mdl"
+ENT.AutomaticFrameAdvance = true
+ENT.Spawnable = false
+ENT.AdminSpawnable = false
+ENT.PrintName = "Liquid Oxygen"
+ENT.Category = "Zeros Methlab 2"
+ENT.RenderGroup = RENDERGROUP_OPAQUE
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        
+
+
+function ENT:CanProperty(ply)
+    return zclib.Player.IsAdmin(ply)
+end
+
+function ENT:CanTool(ply, tab, str)
+    return zclib.Player.IsAdmin(ply)
+end
+
+function ENT:CanDrive(ply)
+    return zclib.Player.IsAdmin(ply)
+end
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        
+

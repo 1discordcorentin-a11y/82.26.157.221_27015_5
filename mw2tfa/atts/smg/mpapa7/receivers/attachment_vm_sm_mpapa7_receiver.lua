@@ -1,0 +1,6 @@
+-- oink.industries
+-- lua source: mw2tfa/atts/smg/mpapa7/receivers/attachment_vm_sm_mpapa7_receiver.lua
+ 
+ 
+ATTACHMENT.Base = "att_receiver"
+ATTACHMENT.Model = Model("models/viper/mw/attachments/mpapa7/attachment_vm_sm_mpapa7_receiver.mdl")
